@@ -970,6 +970,10 @@
             "matches": ["*://*.okcupid.com/*"]
         },
         {
+            "js": ["plugins/olx.js"],
+            "matches": ["*://*.olx.pl/*"]
+        },
+        {
             "js": ["plugins/paheal.js"],
             "matches": ["*://*.paheal.net/*"]
         },
